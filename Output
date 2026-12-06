@@ -1,0 +1,4 @@
+const modifier = (text) => {
+  return StoryGuard.onOutput(text);
+};
+modifier(text);
