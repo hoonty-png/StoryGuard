@@ -3,8 +3,8 @@ const SG_VAULT_KEY = "storyguard_secret_vault";
 const SG_EVENTS_KEY = "storyguard_key_events";
 const SG_TIME_BOND_KEY = "bond_config_settings";
 
-const SG_PROTECTED_TYPES = [
-  "Config", "Calendar", "Bond", "Brain", "Vault", "Chronos", "Events", "class"
+const SG_PROTECTED_TYPES = [  
+"Config", "Calendar", "Bond", "rpg", "Brain", "Vault", "Chronos", "Events", "Voice", "class"
 ];
 const SG_MEMORY_TYPES = ["Memory", "Reveal"];
 
